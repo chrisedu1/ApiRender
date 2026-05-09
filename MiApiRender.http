@@ -1,0 +1,6 @@
+@MiApiRender_HostAddress = http://localhost:5121
+
+GET {{MiApiRender_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
